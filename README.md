@@ -22,3 +22,13 @@
 
 - Website: https://tooljethub.com
 - Email: support@tooljethub.com
+
+## Open-Source SEO, AEO, GEO and Free Calculator Repositories
+
+- [SEO AEO GEO Agent Skills](https://github.com/tooljethub/seo-aeo-geo-agent-skills) — keyword research, article writing, schema and WordPress automation for AI agents.
+- [SEO AEO GEO Article Repository](https://github.com/tooljethub/seo-aeo-geo-article-repository) — article writing rules and quality criteria for Muse and other AI agents.
+- [ToolJet Hub Free Calculators](https://github.com/tooljethub/tooljethub-free-calculators) and [Awesome Free Calculators](https://github.com/tooljethub/awesome-free-calculators) — free online calculators, no sign-up.
+- [Free Calculator Widgets](https://github.com/tooljethub/free-calculator-widgets) — embeddable calculator widgets for websites.
+- [WordPress SEO Agent Plugin](https://github.com/tooljethub/wordpress-seo-agent-plugin), [Free APIs for Websites](https://github.com/tooljethub/free-apis-for-websites), [Social Media Post Automation](https://github.com/tooljethub/social-media-post-automation) and [AI Video Clips Automation](https://github.com/tooljethub/ai-video-clips-automation).
+
+Website: [tooljethub.com](https://tooljethub.com)
