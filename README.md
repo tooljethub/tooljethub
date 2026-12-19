@@ -16,7 +16,7 @@
 
 - 200+ free calculators live on ToolJet Hub across 12 hubs
 - Free standalone offline calculators in `tooljethub-free-calculators`
-- Building a free SEO / AEO / GEO agent-skills repository (keyword research, article writing, internal linking, schema, free APIs) — coming soon
+- Free SEO / AEO / GEO agent-skills, article, video, social and WordPress repositories — keyword research, article writing, internal linking, schema, free APIs
 
 ## Reach me
 
@@ -30,5 +30,10 @@
 - [ToolJet Hub Free Calculators](https://github.com/tooljethub/tooljethub-free-calculators) and [Awesome Free Calculators](https://github.com/tooljethub/awesome-free-calculators) — free online calculators, no sign-up.
 - [Free Calculator Widgets](https://github.com/tooljethub/free-calculator-widgets) — embeddable calculator widgets for websites.
 - [WordPress SEO Agent Plugin](https://github.com/tooljethub/wordpress-seo-agent-plugin), [Free APIs for Websites](https://github.com/tooljethub/free-apis-for-websites), [Social Media Post Automation](https://github.com/tooljethub/social-media-post-automation) and [AI Video Clips Automation](https://github.com/tooljethub/ai-video-clips-automation).
+- [ToolJet Calculator Embed Kit](https://github.com/tooljethub/tooljet-calculator-embed-kit) — embeddable calculator widgets for any website, and [ToolJet AI Agent Builder](https://github.com/tooljethub/tooljet-ai-agent-builder) — free no-code AI agent builder with your own API key.
 
 Website: [tooljethub.com](https://tooljethub.com)
+
+**Keywords:** ToolJet Hub, 200+ free online calculators, ROAS calculator, profit margin calculator, EMI calculator, ROI calculator, Zakat calculator, free calculator widgets, SEO AEO GEO agent skills, AI agent builder.
+
+Profile method: [34 researched profile tricks, keywords and agent team rules](docs/profile-34-tricks-agent-team-2026-12-20.md). AI agents: read [AI-RULES.md](AI-RULES.md) first.
