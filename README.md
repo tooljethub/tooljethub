@@ -7,6 +7,7 @@
 [ToolJet Hub](https://tooljethub.com) is a free online calculator suite across 12 hubs — paid ads, e-commerce, SaaS, business finance, SEO, social media, agency, brand, real estate, everyday finance, health and math. ROAS calculator, profit margin calculator, EMI calculator, ROI calculator, salary tax, Zakat calculator and 200+ tools in total. No sign-up, no paywall — live results, charts and AI recommendations in your browser.
 
 - Website: https://tooljethub.com
+- MCP server for AI agents: https://tooljethub.com/mcp — free, read-only tools to list/search calculators and run ROAS, profit margin, BMI and EMI calculations from any MCP client.
 - Facebook: https://www.facebook.com/tooljethub/
 - Instagram: https://www.instagram.com/tooljethub
 - YouTube: https://www.youtube.com/@tooljethub
