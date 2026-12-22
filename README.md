@@ -37,4 +37,4 @@ Website: [tooljethub.com](https://tooljethub.com)
 
 **Keywords:** ToolJet Hub, 200+ free online calculators, ROAS calculator, profit margin calculator, EMI calculator, ROI calculator, Zakat calculator, free calculator widgets, SEO AEO GEO agent skills, AI agent builder.
 
-Profile method: [34 researched profile tricks, keywords and agent team rules](docs/profile-34-tricks-agent-team-2026-12-20.md). AI agents: read [AI-RULES.md](AI-RULES.md) first.
+Maintainer notes (internal working rules for this profile, not product claims): [profile method](docs/profile-34-tricks-agent-team-2026-12-20.md) and [AI-RULES.md](AI-RULES.md) for AI agents.
