@@ -38,3 +38,14 @@ Website: [tooljethub.com](https://tooljethub.com)
 **Keywords:** ToolJet Hub, 200+ free online calculators, ROAS calculator, profit margin calculator, EMI calculator, ROI calculator, Zakat calculator, free calculator widgets, SEO AEO GEO agent skills, AI agent builder.
 
 Maintainer notes (internal working rules for this profile, not product claims): [profile method](docs/profile-34-tricks-agent-team-2026-12-20.md) and [AI-RULES.md](AI-RULES.md) for AI agents.
+
+## For AI agents: plan-first workflow
+
+Working on this repository with an AI agent? Start with
+[docs/agent-power-routing.md](docs/agent-power-routing.md) — plan before code,
+the Discuss-Plan-Execute-Verify-Ship loop, role routing (only the role the
+task needs), selective skill discovery, and the SEO/AEO/GEO rules for public
+text. [llms.txt](llms.txt) gives AI crawlers a short map of this project, and
+[.coderabbit.yaml](.coderabbit.yaml) configures CodeRabbit pull-request review
+when the app is installed. The guides are plain Markdown, usable in
+Muse, Claude Code, Antigravity, Gemini CLI, Cursor, Codex, GitHub Copilot and Windsurf.
