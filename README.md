@@ -32,12 +32,14 @@
 - [Free Calculator Widgets](https://github.com/tooljethub/free-calculator-widgets) — embeddable calculator widgets for websites.
 - [WordPress SEO Agent Plugin](https://github.com/tooljethub/wordpress-seo-agent-plugin), [Free APIs for Websites](https://github.com/tooljethub/free-apis-for-websites), [Social Media Post Automation](https://github.com/tooljethub/social-media-post-automation) and [AI Video Clips Automation](https://github.com/tooljethub/ai-video-clips-automation).
 - [ToolJet Calculator Embed Kit](https://github.com/tooljethub/tooljet-calculator-embed-kit) — embeddable calculator widgets for any website, and [ToolJet AI Agent Builder](https://github.com/tooljethub/tooljet-ai-agent-builder) — free no-code AI agent builder with your own API key.
+- [SEO Schema Checker Action](https://github.com/tooljethub/seo-schema-checker-action) — free GitHub Action that checks live URLs for SEO and structured-data basics: status, title, meta, H1, canonical, JSON-LD and FAQ schema.
+- [Map Animation Automation](https://github.com/tooljethub/map-animation-automation) — AI map animation automation for geography, history, animal migration and human journey videos, with agents, skills and YouTube metadata.
 
 Website: [tooljethub.com](https://tooljethub.com)
 
 **Keywords:** ToolJet Hub, 200+ free online calculators, ROAS calculator, profit margin calculator, EMI calculator, ROI calculator, Zakat calculator, free calculator widgets, SEO AEO GEO agent skills, AI agent builder.
 
-Maintainer notes (internal working rules for this profile, not product claims): [profile method](docs/profile-34-tricks-agent-team-2026-12-20.md) and [AI-RULES.md](AI-RULES.md) for AI agents.
+Maintainer notes (internal working rules for this profile, not product claims): [profile method](docs/profile-34-tricks-agent-team-2026-12-20.md), [compatibility and growth](docs/compatibility-and-growth.md) and [AI-RULES.md](AI-RULES.md) for AI agents.
 
 ## For AI agents: plan-first workflow
 
